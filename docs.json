@@ -52,6 +52,7 @@
         "group": "Account",
         "pages": [
           "account/reset-password",
+          "account/two-factor-authentication",
           "account/lost-recipes"
         ]
       },
