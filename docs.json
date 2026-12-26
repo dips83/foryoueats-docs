@@ -42,6 +42,15 @@
         ]
       },
       {
+        "group": "Planning and Sharing",
+        "pages": [
+          "planning/meal-planner",
+          "planning/shopping-lists",
+          "planning/pantry",
+          "planning/friends-pantry-pals"
+        ]
+      },
+      {
         "group": "Connected Apps",
         "pages": [
           "integrations/claude",
