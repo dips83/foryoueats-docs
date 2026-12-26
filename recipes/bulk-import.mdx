@@ -1,6 +1,6 @@
 ---
 title: "Bulk Import Recipes from Another App"
-description: "Move your recipe library from Cookbook, Plan To Eat, Copy Me That, Paprika, or Recipe Keeper into Foryoueats, or re-import a Foryoueats export, by uploading one file."
+description: "Move your recipe library from CookBook, Plan To Eat, Copy Me That, Paprika, or Recipe Keeper into Foryoueats, or re-import a Foryoueats export, by uploading one file."
 ---
 
 If you're switching to Foryoueats from another recipe manager, you don't have to start from scratch. Export your recipes from your current app and upload the file to bring your entire library over at once.
@@ -12,8 +12,9 @@ If you're switching to Foryoueats from another recipe manager, you don't have to
 ## Before you start
 
 - Files can be up to 60MB.
-- You can import up to 2,500 recipes at a time.
+- You can import up to 3,000 recipes at a time.
 - A ZIP file can hold up to 200MB once unzipped.
+- Recipes you already have are skipped, so importing the same file twice won't make copies.
 
 ## Open Bulk Import
 
@@ -22,15 +23,15 @@ Click your avatar in the top right (on a phone, tap **Menu** in the bottom bar) 
 ## Supported apps
 
 <AccordionGroup>
-  <Accordion title="Cookbook">
-    Cookbook exports recipes as a ZIP file of YAML files.
+  <Accordion title="CookBook">
+    CookBook exports recipes as a ZIP file of YAML files.
 
     <Steps>
-      <Step title="Export from Cookbook">
-        In Cookbook, go to **Settings → Backup / Export** and tap **Backup / export recipes**. Select **YAML files** as the format and tap **Backup**. This will produce a ZIP file.
+      <Step title="Export from CookBook">
+        In CookBook, open the menu, go to **Settings** and, under Backup, choose **Backup / Export Recipes**. Select **YAML files** as the format and tap **Backup**. This will produce a ZIP file.
       </Step>
       <Step title="Upload to Foryoueats">
-        In **Bulk Import/Export Recipes**, select **Cookbook**, tap **Choose a file**, pick your ZIP, and tap **Import**.
+        In **Bulk Import/Export Recipes**, select **CookBook**, tap **Choose a file**, pick your ZIP, and tap **Import**.
       </Step>
       <Step title="Review imported recipes">
         Open **My Recipes** after the import completes to confirm your recipes came through correctly.
@@ -43,7 +44,7 @@ Click your avatar in the top right (on a phone, tap **Menu** in the bottom bar) 
 
     <Steps>
       <Step title="Export from Plan To Eat">
-        In Plan To Eat, go to **My Account** and scroll down to **Export My Recipes**. Click **Download csv file (spreadsheet)**.
+        In Plan To Eat, click your account icon and choose **My Account**, then **Export My Recipes**. Choose **.csv** and save the file.
       </Step>
       <Step title="Upload to Foryoueats">
         In **Bulk Import/Export Recipes**, select **Plan To Eat**, tap **Choose a file**, pick your CSV, and tap **Import**.
@@ -70,24 +71,20 @@ Click your avatar in the top right (on a phone, tap **Menu** in the bottom bar) 
     </Steps>
   </Accordion>
 
-  <Accordion title="Paprika Recipe Manager 3">
+  <Accordion title="Paprika Recipe Manager">
     Paprika exports recipes in HTML format. You'll need to zip the exported folder before uploading.
 
     <Steps>
       <Step title="Export from Paprika">
-        In Paprika 3, go to **File → Export Recipes**. Set the format to **HTML** and click **Export**. Paprika will create a folder. Zip that folder and upload the ZIP file.
+        In Paprika, go to **File → Export** on a computer, or **Settings → Manage → Export Recipes** on a phone. Set the format to **HTML** and export. Paprika will create a folder. Zip that folder and upload the ZIP file.
       </Step>
       <Step title="Upload to Foryoueats">
-        In **Bulk Import/Export Recipes**, select **Paprika Recipe Manager 3**, tap **Choose a file**, pick your ZIP, and tap **Import**.
+        In **Bulk Import/Export Recipes**, select **Paprika Recipe Manager**, tap **Choose a file**, pick your ZIP, and tap **Import**.
       </Step>
       <Step title="Review imported recipes">
         Open **My Recipes** to confirm your library imported correctly.
       </Step>
     </Steps>
-
-    <Note>
-      Paprika's export is only available on the desktop app (Mac or Windows). If you use Paprika on iOS or Android only, you'll need to install the desktop app to export.
-    </Note>
   </Accordion>
 
   <Accordion title="Recipe Keeper">
@@ -111,7 +108,7 @@ Click your avatar in the top right (on a phone, tap **Menu** in the bottom bar) 
 
     <Steps>
       <Step title="Export from Foryoueats">
-        In **Bulk Import/Export Recipes**, open the **Export Recipes** tab and download the Excel file.
+        In **Bulk Import/Export Recipes**, open the **Export Recipes** tab, choose **Excel** and tap **Export**. See [Export and back up your recipes](/account/export-backup).
       </Step>
       <Step title="Upload to Foryoueats">
         Back on the **Import Recipes** tab, select **Foryoueats**, tap **Choose a file**, pick your .xlsx file, and tap **Import**.
@@ -125,11 +122,13 @@ Click your avatar in the top right (on a phone, tap **Menu** in the bottom bar) 
 
 ## After you upload
 
-Your recipes import in the background, and you'll see "Your recipes are importing and should be done shortly." If some recipes can't be imported, Foryoueats lists each one by row and name with the reason, and the rest still import.
+Your recipes import in the background and appear on **My Recipes** a few at a time. A large library can take half an hour or more. There's no need to import again.
+
+You'll see how many are on the way and which were skipped because you already have them. If some recipes can't be imported, Foryoueats lists each one by row and name with the reason, and the rest still import.
 
 ## Who can see imported recipes
 
-Imported recipes follow your **Settings → Share** choice, except Foryoueats files, which keep each recipe's own Private setting. Recipes that came with a source link stay out of the public community. A recipe you typed into your old app yourself, with no link, is treated like any recipe you create in Foryoueats.
+Imported recipes follow your **Settings → Sharing** choice, except Foryoueats files, which keep each recipe's own Private setting. Recipes that came with a source link stay out of the public community. A recipe you typed into your old app yourself, with no link, is treated like any recipe you create in Foryoueats.
 
 ## Using a different app?
 
